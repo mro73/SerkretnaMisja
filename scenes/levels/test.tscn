@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cfeexb456u67f"]
+
+[ext_resource type="PackedScene" uid="uid://cnk7hyljsyw8x" path="res://scenes/characters/rat.tscn" id="1_8153q"]
+
+[node name="Test" type="Node2D" unique_id=479483872]
+
+[node name="Rat" parent="." unique_id=966454897 instance=ExtResource("1_8153q")]
+position = Vector2(403, 152)
