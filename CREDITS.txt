@@ -1,0 +1,95 @@
+SERKRETNA MISJA
+===============
+Autorka gry: Klaudia Mróz
+Projekt zaliczeniowy, gra niekomercyjna.
+
+Dla Manki i Panki
+
+
+GRAFIKA
+=======
+
+1. Modern Interiors (wersja darmowa)
+   Autor:  LimeZu (@lime_px)
+   Link:   https://limezu.itch.io/moderninteriors/devlog/244045/free-version-overview-18042021-update
+   Użycie: TYLKO projekty niekomercyjne
+   Zmiany: brak
+
+   Licencja (treść ze strony autora):
+     FREE VERSION LICENSE:
+     CAN:
+       YOU CAN USE THE ASSET IN NON COMMERCIAL PROJECTS
+       YOU CAN EDIT THE SPRITES AND USE THEM IN NON COMMERCIAL PROJECTS
+     CAN'T:
+       YOU CAN'T USE THE ASSET IN COMMERCIAL PROJECTS
+       YOU CAN'T EDIT THE SPRITES AND USE THEM IN COMMERCIAL PROJECTS
+       YOU CAN'T EDIT AND RESELL THE SPRITES
+
+2. Household items
+   Autor:  NicoIIino
+   Link:   https://nicoiiino.itch.io/household-items-32x32-pixel-art
+   Użycie: projekty prywatne i komercyjne; zakaz redystrybucji samych plików
+   Zmiany: brak
+
+   Licencja (treść ze strony autora):
+     You are free to:
+     - Use these sprites in personal and commercial projects (games, videos,
+       prototypes, etc.).
+     - Modify, edit, or crop the sprites to fit your project.
+     Conditions:
+     - You MAY NOT resell, redistribute, repackage, or claim
+       ownership/copyright over these sprites as standalone assets or asset
+       packs.
+     All rights to the original artwork remain with the creator.
+
+3. RATS! - 4 colors of Rat sprites 48*48
+   Autor:  Micax
+   Link:   https://micaxx.itch.io/rats
+   Użycie: dowolne; podanie autora mile widziane
+   Zmiany: kolory zmieniane w silniku (modulate)
+
+   Licencja (treść ze strony autora):
+     Free to use in whatever way you want in whatever program you want,
+     credit if you want to!
+     If these don't exactly match ur game's aesthetic feel free to edit them
+     all you like, even use them as a base for other sprites!
+
+4. Kitchen Assets
+   Autor:  Reakain (https://reakain.itch.io/)
+   Link:   https://reakain.itch.io/kitchen-assets
+   Użycie: projekty darmowe i komercyjne; zakaz redystrybucji i odsprzedaży
+           (na stronie także: zakaz użycia do mowy nienawiści, NFT
+           i trenowania AI)
+   Zmiany: brak
+
+   Licencja (treść ze strony autora):
+     This asset pack can be used in both free and commercial projects. You can
+     modify it to suit your own needs. Credit is not necessary, but very much
+     appreciated. You may not redistribute it or resell it.
+
+
+SILNIK
+======
+
+This game uses Godot Engine, available under the following license:
+
+Copyright (c) 2014-present Godot Engine contributors.
+Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

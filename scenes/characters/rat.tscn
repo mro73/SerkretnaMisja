@@ -2,69 +2,74 @@
 
 [ext_resource type="Script" uid="uid://c4j5p7x0bcich" path="res://scenes/characters/rat.gd" id="1_wkhkg"]
 [ext_resource type="Texture2D" uid="uid://cn6djweh271k5" path="res://assets/sprites/Rats.png" id="2_c708b"]
+[ext_resource type="Shader" uid="uid://bk80qb67r7msd" path="res://scenes/characters/outline.gdshader" id="2_d0uui"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_c708b"]
+shader = ExtResource("2_d0uui")
+shader_parameter/outline_color = Color(0.17, 0.11, 0.1, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wkhkg"]
+atlas = ExtResource("2_c708b")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c708b"]
+atlas = ExtResource("2_c708b")
+region = Rect2(48, 0, 48, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_d0uui"]
 atlas = ExtResource("2_c708b")
-region = Rect2(432, 0, 48, 48)
+region = Rect2(96, 0, 48, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_qbqcy"]
 atlas = ExtResource("2_c708b")
-region = Rect2(480, 0, 48, 48)
+region = Rect2(0, 48, 48, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_7vg2a"]
 atlas = ExtResource("2_c708b")
-region = Rect2(528, 0, 48, 48)
+region = Rect2(48, 48, 48, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_agn0m"]
 atlas = ExtResource("2_c708b")
-region = Rect2(432, 48, 48, 48)
+region = Rect2(96, 48, 48, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_sgqwd"]
 atlas = ExtResource("2_c708b")
-region = Rect2(480, 48, 48, 48)
+region = Rect2(0, 96, 48, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_xpbwg"]
 atlas = ExtResource("2_c708b")
-region = Rect2(528, 48, 48, 48)
+region = Rect2(48, 96, 48, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_hb38p"]
 atlas = ExtResource("2_c708b")
-region = Rect2(432, 96, 48, 48)
+region = Rect2(96, 96, 48, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_gqr0w"]
 atlas = ExtResource("2_c708b")
-region = Rect2(480, 96, 48, 48)
+region = Rect2(0, 144, 48, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ps5an"]
 atlas = ExtResource("2_c708b")
-region = Rect2(528, 96, 48, 48)
+region = Rect2(48, 144, 48, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_uecgm"]
 atlas = ExtResource("2_c708b")
-region = Rect2(432, 144, 48, 48)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_xlt48"]
-atlas = ExtResource("2_c708b")
-region = Rect2(480, 144, 48, 48)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_mk3em"]
-atlas = ExtResource("2_c708b")
-region = Rect2(528, 144, 48, 48)
+region = Rect2(96, 144, 48, 48)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_dxkpy"]
 animations = [{
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_wkhkg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c708b")
+}, {
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_d0uui")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_qbqcy")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_7vg2a")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_qbqcy")
+"texture": SubResource("AtlasTexture_c708b")
 }],
 "loop": 2,
 "name": &"walk_down",
@@ -72,16 +77,16 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_qbqcy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7vg2a")
+}, {
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_agn0m")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_sgqwd")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_xpbwg")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_sgqwd")
+"texture": SubResource("AtlasTexture_7vg2a")
 }],
 "loop": 2,
 "name": &"walk_left",
@@ -89,16 +94,16 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_sgqwd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xpbwg")
+}, {
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_hb38p")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_gqr0w")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ps5an")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_gqr0w")
+"texture": SubResource("AtlasTexture_xpbwg")
 }],
 "loop": 2,
 "name": &"walk_right",
@@ -106,16 +111,16 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_gqr0w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ps5an")
+}, {
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_uecgm")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_xlt48")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_mk3em")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_xlt48")
+"texture": SubResource("AtlasTexture_ps5an")
 }],
 "loop": 2,
 "name": &"walk_up",
@@ -127,15 +132,16 @@ radius = 8.0
 
 [node name="Rat" type="CharacterBody2D" unique_id=2011883303]
 script = ExtResource("1_wkhkg")
+tint = Color(1.4369954, 1.4369954, 1.4369954, 1)
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1713322960]
+material = SubResource("ShaderMaterial_c708b")
 sprite_frames = SubResource("SpriteFrames_dxkpy")
-animation = &"walk_up"
-frame_progress = 0.29088342
+animation = &"walk_down"
 offset = Vector2(0, -9)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=872088254]
 shape = SubResource("CircleShape2D_dw5lw")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2138612399]
-zoom = Vector2(3, 3)
+process_callback = 0
