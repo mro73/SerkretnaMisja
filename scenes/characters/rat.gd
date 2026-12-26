@@ -6,6 +6,7 @@ extends CharacterBody2D
 @onready var anim: AnimatedSprite2D = $AnimatedSprite2D
 
 var last_dir := "down"
+var is_hidden := false   # kryjówki ustawią to później na true
 var horizontal_last := true   # czy ostatnio wciśnięto lewo/prawo
 var was_moving := false       # czy w poprzedniej klatce szczur chodził
 var next_step := 0            # która klatka kroku przy ruszeniu (0 lub 2)

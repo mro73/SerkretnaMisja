@@ -3,7 +3,7 @@ SERKRETNA MISJA
 Autorka gry: Klaudia Mróz
 Projekt zaliczeniowy, gra niekomercyjna.
 
-Dla Manki i Panki
+Dla Manki, Panki i Frici
 
 
 GRAFIKA
@@ -67,6 +67,10 @@ GRAFIKA
      modify it to suit your own needs. Credit is not necessary, but very much
      appreciated. You may not redistribute it or resell it.
 
+5. Cat sprite "Cat Bread"
+   Autor:  glowli (https://glowli.itch.io)
+   Link:   https://glowli.itch.io/catbread
+   Licencja: Creative Commons (Personal & Commercial)
 
 SILNIK
 ======

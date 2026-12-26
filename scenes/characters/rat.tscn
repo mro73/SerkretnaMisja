@@ -130,7 +130,7 @@ animations = [{
 [sub_resource type="CircleShape2D" id="CircleShape2D_dw5lw"]
 radius = 8.0
 
-[node name="Rat" type="CharacterBody2D" unique_id=2011883303]
+[node name="Rat" type="CharacterBody2D" unique_id=2011883303 groups=["player"]]
 script = ExtResource("1_wkhkg")
 tint = Color(1.4369954, 1.4369954, 1.4369954, 1)
 
